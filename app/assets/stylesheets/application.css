@@ -1,0 +1,146 @@
+/*
+ * Este es el archivo principal de estilos.
+ * Contiene estilos básicos para mejorar la presentación del scaffold de Estudiante.
+ * Usa colores y estructura moderna para una mejor experiencia de usuario.
+ */
+
+/* Estilos generales del cuerpo */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9; /* Fondo muy claro */
+    color: #333;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* Contenedor principal para centrar */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 20px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+    border-radius: 8px;
+}
+
+/* Estilos para encabezados (New Estudiante, Estudiantes) */
+h1 {
+    color: #007bff; /* Azul primario */
+    border-bottom: 2px solid #e9ecef;
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+    font-size: 2em;
+}
+
+/* Estilos para enlaces (Show, Edit, Destroy, Back) */
+a {
+    color: #007bff;
+    text-decoration: none;
+    transition: color 0.3s;
+    margin-right: 10px;
+}
+
+a:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+/* Estilos para la tabla (Vista Index) */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #dee2e6;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #007bff;
+    color: white;
+    font-weight: 600;
+}
+
+tr:nth-child(even) {
+    background-color: #f8f9fa; /* Franjas suaves */
+}
+
+/* Estilos para formularios (Vista New/Edit) */
+.field {
+    margin-bottom: 20px;
+}
+
+.field label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #495057;
+}
+
+.field input[type="text"] {
+    width: 95%;
+    padding: 12px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    box-sizing: border-box; /* Asegura que el padding no cambie el ancho total */
+    transition: border-color 0.3s;
+}
+
+.field input[type="text"]:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+.actions input[type="submit"] {
+    background-color: #28a745; /* Verde para acción de crear/guardar */
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.actions input[type="submit"]:hover {
+    background-color: #218838;
+}
+
+/* Mensajes de error (Validación) */
+#error_explanation {
+    background-color: #f8d7da; /* Fondo rojo claro */
+    color: #721c24; /* Texto rojo oscuro */
+    border: 1px solid #f5c6cb;
+    padding: 15px;
+    margin-bottom: 30px;
+    border-radius: 4px;
+}
+
+#error_explanation h2 {
+    color: #721c24;
+    font-size: 1.2em;
+    margin-top: 0;
+    border-bottom: 1px solid #f5c6cb;
+    padding-bottom: 10px;
+}
+
+#error_explanation ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin-top: 10px;
+}
+
+/* Mensajes de éxito (Notices) */
+.notice {
+    background-color: #d4edda; /* Fondo verde claro */
+    color: #155724; /* Texto verde oscuro */
+    border: 1px solid #c3e6cb;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    font-weight: bold;
+}
